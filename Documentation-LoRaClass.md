@@ -9,4 +9,7 @@ Image taken from: [de.pinout.xyz](https://de.pinout.xyz/#)
 # Function description
 
 
-## begin(ss, reset, dio0, frequency, spi, spi_frequency, power)
+## begin()
+Must be called at the beginning of the programm. If you want to change the used Pins call 
+
+##setPins(ss, reset, dio0)
