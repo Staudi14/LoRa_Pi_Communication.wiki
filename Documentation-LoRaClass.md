@@ -40,6 +40,38 @@ Image taken from: [de.pinout.xyz](https://de.pinout.xyz/#)
 
 # Function description
 
+## Setting up SPI communication
+
+### setSPIPort(port)
+Sets the used SPI port. Newer Raspberry Pi's (Raspberry Pi 2 and above) have two SPI interfaces.
+Must be called before [begin()](https://github.com/Staudi14/LoRa_Pi_Communication/wiki/Documentation-LoRaClass#begin)!!
+<table>
+    <tr>
+        <th></th>
+        <th><b>Parameter</b></th>
+        <th><b>MISO - Pin</b></th>
+        <th><b>MOSI - Pin</b></th>
+        <th><b>SCK - Pin</b></th>
+    </tr>
+    <tr>
+        <th>SPI0 (default)</th>
+        <th>0</th>
+        <th><b>9</b></th>
+        <th><b>10</b></th>
+        <th><b>11</b></th>
+    </tr>
+    <tr>
+        <th>SPI1</th>
+        <th>1</th>
+        <th><b>19</b></th>
+        <th><b>20</b></th>
+        <th><b>21</b></th>
+    </tr>
+</table>
+
+### setSPIFrequency(frequency)
+Must be called befor begin!!!! This methode is used to manually set the SPI frequency. If a logic level converter is used then it is sometimes necessery to adjust the SPI frequency since the logic level converter often can't handle higher frequencies.
+
 ## Setting up the Module
 
 ### begin()
@@ -69,5 +101,36 @@ Sets send and receive frequency. Possible parameters are:
     </tr>
 </table>
 
-## setTxPower(level, ouputPin)
+### setTxPower(level, ouputPin)
 The outputPin Parameter is an optional Parameter and spezifies the output power boost pin whichs default pin is BCM 5. The default output power is 17dBm. For possible output power please consult the datasheet of your used chip.
+
+### setSpreadingFactor(sf)
+Sets the spreading factor of the module. If you want to know how the spreading factor is determined please consult the datasheet of the used chip.
+
+### setSignalBandwidth(sbw)
+Sets the bandwidth of the module. If you want to know how the bandwidth is determined please consult the datasheet of the used chip.
+
+### setCodingRade4(denominator)
+Sets the coding rate of the module. If you want to know how the coding rate is determined please consult the datasheet of the used chip.
+
+### setPreambleLength(length)
+Sets the preamble length of the module. If you want to know how the preamble length is determined please consult the datasheet of the used chip.
+
+### setSyncWord(sw)
+Sets teh sync word  of the module. If you want to know how the sync word is determined please consult the datasheet of the used chip.
+
+### enableCrc()
+Enables the cyclic redundancy check. For more infos consult the datasheet of the used chip.
+
+### disableCrc()
+Disables the cyclic redundyncy check. For more infos consult the datasheet of the used chip.
+
+### enableInvertIQ()
+Is needed for sending and receiving LoRa messages should only be used if you know exactly what you are doing.
+
+### disableInvertIQ()
+Same as above.
+
+### setOCP()
+Sets the overcurrent protection level (per default 100mA)
+
