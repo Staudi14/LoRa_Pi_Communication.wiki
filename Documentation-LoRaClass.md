@@ -10,6 +10,6 @@ Image taken from: [de.pinout.xyz](https://de.pinout.xyz/#)
 
 
 ## begin()
-Must be called at the beginning of the programm. If you want to change the used Pins call 
+Must be called at the beginning of the programm. If you want to change the used Pins call [setPins](https://github.com/Staudi14/LoRa_Pi_Communication/wiki/Documentation-LoRaClass#setpinsss-reset-dio0)
 
 ## setPins(ss, reset, dio0)
