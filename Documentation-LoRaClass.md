@@ -1,6 +1,9 @@
 <- [Back to home](https://github.com/Staudi14/LoRa_Pi_Communication/wiki/)
 # Preample
-The libryry uses the BCM Numbering
+The libryry uses the BCM Numbering. The pin numbers can be seen in following diagramm.
+
+<img style="float: left;" src="https://github.com/Staudi14/LoRa_Pi_Communication/blob/master/Raspberry%20Pi%20Pinout.PNG">
+Image taken from: [https://de.pinout.xyz/#](https://de.pinout.xyz/#)
 
 # Function description
 
