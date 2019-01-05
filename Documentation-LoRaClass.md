@@ -93,7 +93,7 @@ Sets send and receive frequency. Possible parameters are:
     </tr>
     <tr>
         <th>868e6</th>
-        <th>868MHz</th>
+        <th>868MHz (set per default)</th>
     </tr>
     <tr>
         <th>915e6</th>
