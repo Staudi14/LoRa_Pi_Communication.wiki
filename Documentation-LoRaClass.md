@@ -135,7 +135,7 @@ Same as above.
 Sets the overcurrent protection level (per default 100mA)
 
 ## Sending Data
-Work in Progress
+Documentation is work in Progress
 
 ## Receiving Data
-Work in Progress
+Documentation is work in Progress
